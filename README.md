@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AliWallet — Frontend
 
-## Getting Started
+AliWallet é uma aplicação de controle de finanças pessoais. O objetivo é oferecer uma interface simples e visual para quem quer ter clareza sobre para onde o dinheiro está indo — sem planilhas, sem complicação.
 
-First, run the development server:
+Com ela é possível registrar receitas e despesas, organizá-las por categorias personalizadas e visualizar um resumo do saldo ao longo do tempo.
+
+🔗 **[aliwallet-two.vercel.app](https://aliwallet-two.vercel.app)**
+
+---
+
+## Stack
+
+- **Next.js 16** — framework React com App Router
+- **TypeScript**
+- **Tailwind CSS** — estilização
+- **shadcn/ui** — componentes de interface
+- **NextAuth** — autenticação
+- **TanStack Query** — gerenciamento de estado e requisições
+- **React Hook Form** + **Zod** — formulários e validação
+- **Recharts** — gráficos
+- **Axios** — cliente HTTP
+- **date-fns** — manipulação de datas
+
+## Como rodar localmente
+
+**Pré-requisitos:** Node.js 18+
 
 ```bash
+# Clone o repositório
+git clone https://github.com/aalisonbarbosa/aliwallet.git
+cd aliwallet
+
+# Instale as dependências
+npm install
+
+# Configure as variáveis de ambiente
+cp .env.example .env.local
+# Edite .env.local com suas credenciais
+
+# Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Variáveis de ambiente
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```env
+NEXT_PUBLIC_API_URL=http://localhost:8080
+NEXTAUTH_SECRET=sua_chave_secreta
+```
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
+Hospedado na **Vercel**. Cada push na branch `main` dispara um novo deploy automaticamente.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Backend
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Repositório da API: [github.com/aalisonbarbosa/aliwallet-api](https://github.com/aalisonbarbosa/aliwallet-api)
