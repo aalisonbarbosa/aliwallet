@@ -104,7 +104,7 @@ export default function Dashboard() {
     () =>
       monthTxs
         .filter((t) => t.type === "INCOME")
-        .reduce((s, t) => s + t.amount, 0),
+        .reduce((s, t) => s + Number(t.amount), 0),
     [monthTxs],
   );
 
@@ -112,7 +112,7 @@ export default function Dashboard() {
     () =>
       monthTxs
         .filter((t) => t.type === "EXPENSE")
-        .reduce((s, t) => s + t.amount, 0),
+        .reduce((s, t) => s + Number(t.amount), 0),
     [monthTxs],
   );
 

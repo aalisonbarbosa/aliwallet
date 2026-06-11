@@ -139,7 +139,7 @@ export default function Transactions() {
     () =>
       transactions
         .filter((t: Transaction) => t.type === "INCOME")
-        .reduce((s: number, t: Transaction) => s + t.amount, 0),
+        .reduce((s: number, t: Transaction) => s + Number(t.amount), 0),
     [transactions],
   );
 
@@ -147,7 +147,7 @@ export default function Transactions() {
     () =>
       transactions
         .filter((t: Transaction) => t.type === "EXPENSE")
-        .reduce((s: number, t: Transaction) => s + t.amount, 0),
+        .reduce((s: number, t: Transaction) => s + Number(t.amount), 0),
     [transactions],
   );
 
